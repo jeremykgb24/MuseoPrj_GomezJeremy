@@ -1,0 +1,19 @@
+#BlueJ class context
+comment0.target=Persona
+comment0.text=\r\n\ Representa\ a\ la\ persona\ que\ quiere\ adquirir\ boletos\ para\ el\ museo\r\n\ \r\n\ @author\ Jeremy\ Gomez\r\n\ @version\ 1.0\r\n\ @see\ BoletoMuseo\r\n
+comment1.params=nombre\ ident
+comment1.target=Persona(java.lang.String,\ java.lang.String)
+comment1.text=\r\n\ Constructor\ para\ crear\ a\ la\ persona\r\n\ \r\n\ @param\ nombre\ Contiene\ el\ nombre\ de\ la\ persona\r\n\ @param\ ident\ Contiene\ la\ identificacion\ de\ la\ persona\r\n
+comment2.params=pIdentificacion
+comment2.target=void\ setIdentificacion(java.lang.String)
+comment2.text=\r\n\ asigna\ una\ identificacion\ a\ la\ persona\r\n\ \r\n\ @param\ pIdentificacion\ Contiene\ la\ nueva\ identificacion\ de\ la\ persona\r\n
+comment3.params=pMiBoleto
+comment3.target=void\ asignarBoleto(BoletoMuseo)
+comment3.text=\r\n\ asigna\ un\ boleto\ a\ la\ persona\r\n\ \r\n\ @param\ pMiBoleto\ Contiene\ el\ boleto\ generado\ mediante\ la\ asociacion\ de\ la\ clase\ <code>BoletoMuseo<code>\r\n\ @see\ BoletoMuseo\r\n
+comment4.params=
+comment4.target=int\ consultarMiNumeroDeBoleto()
+comment4.text=\r\n\ muestra\ el\ numero\ de\ boleto\ que\ posee\ la\ persona\r\n\ \r\n\ @see\ BoletoMuseo\#getNumeroBoleto()\r\n\ @return\ Devuelve\ el\ numero\ del\ boleto\r\n
+comment5.params=
+comment5.target=java.lang.String\ toString()
+comment5.text=\r\n\ Devuelve\ una\ representacion\ en\ cadena\ con\ los\ datos\ de\ la\ persona\ y\ el\ boleto\ (si\ es\ que\ posee\ un\ boleto)\r\n\ \r\n\ @return\ String\ que\ representa\ los\ datos\r\n
+numComments=6

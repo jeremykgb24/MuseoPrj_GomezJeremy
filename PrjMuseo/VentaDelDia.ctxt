@@ -1,0 +1,19 @@
+#BlueJ class context
+comment0.target=VentaDelDia
+comment0.text=\r\n\ Clase\ que\ guarda\ la\ informacion\ sobre\r\n\ las\ ventas\ de\ boletos\ que\ se\ generaron\ en\ el\ dia\r\n\ \r\n\ @author\ Jeremy\ Gomez\r\n\ @version\ 1.0\r\n\ @see\ BoletoMuseo\r\n
+comment1.params=
+comment1.target=VentaDelDia()
+comment1.text=\r\n\ Metodo\ constructor\ que\ establece\ la\ fecha\ de\ la\ venta\r\n\ y\ inicia\ la\ lista\ de\ los\ boletos\ vendidos\ ese\ dia\r\n\ \r\n\ @see\ \#establecerFechaDeLaVenta()\r\n
+comment2.params=boleto
+comment2.target=void\ registrarVentaBoletos(BoletoMuseo)
+comment2.text=\r\n\ Registra\ el\ nuevo\ boleto\ vendido\r\n\ \r\n\ @param\ boleto\ Nuevo\ boleto\ vendido\ generado\ por\ la\ clase\ BoletoMuseo\r\n\ @see\ BoletoMuseo\r\n
+comment3.params=
+comment3.target=double\ calcularTotalVentaDelDia()
+comment3.text=\r\n\ Calcula\ el\ total\ de\ los\ boletos\ vendidos\ ese\ dia.\r\n\ Toma\ el\ precio\ de\ los\ boletos\ generados\ por\ la\ clase\ BoletoMuseo\r\n\ y\ los\ va\ sumando\ uno\ por\ uno.\r\n\ \r\n\ @return\ Precio\ total\ de\ los\ boletos\ vendidos\ ese\ dia\r\n\ @see\ BoletoMuseo\r\n
+comment4.params=
+comment4.target=java.lang.String\ establecerFechaDeLaVenta()
+comment4.text=\r\n\ Toma\ la\ fecha\ actual\ y\ le\ aplica\ un\ formato\r\n\ \r\n\ @return\ Fecha\ actual\ con\ formato\ aplicado\ "yyyy-MM-dd"\r\n
+comment5.params=
+comment5.target=java.lang.String\ toString()
+comment5.text=\r\n\ Genera\ una\ cadena\ String\ con\ los\ detalles\ de\ la\ venta\ de\ boletos\ de\ ese\ dia.\r\n\ Contiene\ la\ fecha\ de\ la\ venta,\ cantidad\ de\ boletos\ vendidos\ y\ detalles\ de\ cada\ boleto.\r\n\ Para\ cada\ boleto\ generado\ con\ la\ clase\ BoletoMuseo\ se\ toma\ el\ numero\ del\ boleto\ y\ el\ precio.\r\n\ \r\n\ @return\ String\ con\ los\ detalles\ de\ la\ venta\ del\ dia.\r\n\ @see\ BoletoMuseo\r\n
+numComments=6
